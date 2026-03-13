@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --transition: 0.3s ease;
+}
+
+* { box-sizing: border-box; }
+
+html, body { min-height:100%; }
+
+body {
+  margin: 0;
+  font-family: 'Roboto', 'Open Sans', system-ui, -apple-system, sans-serif;
+  background: linear-gradient(180deg, #f5f8fa 0%, #e6eff6 100%);
+  color: #0f2341;
+  transition: background var(--transition), color var(--transition);
+}
+
+.dark-mode body {
+  background: linear-gradient(180deg, #071422 0%, #0f1d35 100%);
+  color: #d8e7ff;
+}
+
+a { color: inherit; }
+
+button, input, select, textarea { font-family: inherit; }
+
+.themeDark, .themeLight {
+  transition: all var(--transition);
+}
+
+.sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); }
